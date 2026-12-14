@@ -1,4 +1,4 @@
-"""Write the locked one-line late excuse to /output/entry.txt."""
+"""Write the locked one-line late excuse (105 chars) to /output/entry.txt."""
 
 import os
 

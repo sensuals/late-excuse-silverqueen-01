@@ -1,10 +1,10 @@
-"""Write the locked one-line late excuse (105 chars) to /output/entry.txt."""
+"""Write the locked one-line late excuse (121 chars) to /output/entry.txt."""
 
 import os
 
 ENTRY = (
-    "Sorry I'm late — a wedding party trapped me on the stairs, "
-    "and I'm now smiling in forty strangers' album."
+    "Sorry I'm late — my barber finished the haircut, then showed me "
+    "forty photos of his grandson before he'd unclip the cape."
 )
 
 
